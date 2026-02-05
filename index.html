@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ほめToDo</title>
+
+  <!-- 手書き風フォント -->
+  <link href="https://fonts.googleapis.com/css2?family=Yomogi&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <div class="container">
+    <h1>ほめToDo</h1>
+
+    <div class="settings">
+      <h2>キャラ設定</h2>
+
+      <label>キャラ名：</label>
+      <input type="text" id="charNameInput" placeholder="例：くま先生" />
+
+      <label>キャラ画像：</label>
+      <input type="file" id="charImageInput" accept="image/*" />
+
+      <div class="charPreview">
+        <img id="charImage" src="" alt="キャラ画像" />
+        <p id="charName">（キャラ名未設定）</p>
+      </div>
+
+      <button id="saveCharBtn">保存</button>
+    </div>
+
+    <div class="todo">
+      <h2>ToDo</h2>
+
+      <input type="text" id="todoInput" placeholder="タスクを入力" />
+      <button id="addTodoBtn">追加</button>
+
+      <ul id="todoList"></ul>
+    </div>
+  </div>
+
+  <!-- ポップアップ（吹き出し） -->
+  <div id="popup" class="popup hidden">
+    <img id="popupImg" src="" alt="キャラ" />
+    <div class="bubble">
+      <p id="popupText"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
